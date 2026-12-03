@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Generated artefacts: reproducible from a seed with `python -m qresearch init`
+challenges/
+results/
+
+# Third-party content: not redistributed with the repository
+# (arXiv papers and abstracts stay under their authors' copyright)
+research/2607.09814.html
+research/arxiv_cache.json

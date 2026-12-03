@@ -1,0 +1,29 @@
+[project]
+name = "encryption-attack-review"
+version = "0.1.0"
+description = "Reproducibility testbed: implementations of published RSA/ECC cryptanalytic methods"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "cryptography>=42",
+    "sympy>=1.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib>=3.8"]
+
+[project.scripts]
+encryption_attack_review = "encryption_attack_review.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["encryption_attack_review*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: runs real 2048-bit key generation",
+]
