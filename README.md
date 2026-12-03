@@ -52,9 +52,13 @@ python -m encryption_attack_review arxiv         # arXiv survey digest
 
 `attack` remains as an alias of `evaluate` for continuity.
 
-Requirements: Python 3.11+, `numpy`, `cryptography`, `sympy` (optionally `matplotlib` for
-`--plot`). Nothing needs to be installed -- `python -m encryption_attack_review` runs from
-the repository root.
+Requirements: Python 3.11+ and three runtime packages -- `numpy`, `cryptography`,
+`sympy` (`matplotlib` additionally for `--plot`).
+
+No packaging step is needed: run `python -m encryption_attack_review` from the
+repository root, or add the checkout to `PYTHONPATH` and call it from anywhere.
+`pip install .` also works; it only adds the `encryption_attack_review` console
+script.
 
 External tools (optional -- everything else runs without them):
 
