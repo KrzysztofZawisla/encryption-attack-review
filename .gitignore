@@ -6,7 +6,7 @@ venv/
 .pytest_cache/
 .mypy_cache/
 
-# Generated artefacts: reproducible from a seed with `python -m qresearch init`
+# Generated artefacts: reproducible from a seed with `python -m encryption_attack_review init`
 challenges/
 results/
 

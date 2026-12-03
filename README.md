@@ -237,6 +237,17 @@ python -m pytest -q
 The tests check `n*G = O` for P-256, every method against the instance built for it, and
 that `secure-2048` **reproduces nothing** -- the negative control.
 
+## Secret scanning
+
+```powershell
+python scripts/scan_secrets.py
+```
+
+Runs [gitleaks](https://github.com/gitleaks/gitleaks) over both the git history and the
+working tree, with findings redacted so a report can be shared safely. Exit code is 0 when
+clean, 1 on findings, 2 when gitleaks is missing. `--report results/gitleaks.json` writes a
+JSON report per pass; `--no-history` or `--history-only` narrows the scan.
+
 ## Scope and ethics
 
 - Every instance is generated locally from a fixed seed; no external key, certificate or
